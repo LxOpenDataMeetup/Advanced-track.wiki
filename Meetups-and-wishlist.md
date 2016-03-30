@@ -10,6 +10,8 @@
 
 # Wishlist: 
 
+- Recommendation Engines 
+
 - Advanced validation techniques 
   - Cross Validation 
   - Grid Search 
